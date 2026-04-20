@@ -1,0 +1,49 @@
+# 🔒 SAP LOCK Record — {{STUDY_NAME}}
+
+> 이 파일을 `LOCKED.md`로 이름 바꾸면 SAP가 봉인됩니다.
+> 봉인 후 `analysis-plan/` 안의 문서를 변경할 때는 `analyses/deviations.md`에 기록하세요.
+
+## 봉인 정보
+
+- **봉인 일시**: YYYY-MM-DD HH:MM
+- **봉인자**: ___
+- **봉인 시점 SAP 버전 (git commit hash)**: ___
+
+## 봉인 시점 파일 해시 (SHA256)
+
+분석 시작 후 SAP 문서가 변경되지 않았는지 검증용.
+
+| 파일 | SHA256 |
+|---|---|
+| primary.md | |
+| secondary.md | |
+| sensitivity.md | |
+| subgroup.md | |
+
+> 해시 계산: `sha256sum docs/analysis-plan/*.md`
+
+## 봉인 직전 체크리스트
+
+- [ ] Protocol 최종 확정 (`docs/protocol.md`)
+- [ ] IRB 승인 완료 (`docs/ethics.md`)
+- [ ] Cohort 정의 확정 (`docs/cohort/inclusion-exclusion.md`)
+- [ ] Sample size 산출 완료 (`docs/cohort/sample-size.md`)
+- [ ] Data dictionary 모든 변수 정의 완료
+- [ ] Primary / Secondary / Sensitivity / Subgroup analysis plan 모두 작성
+- [ ] 결측치 처리 방법 명시
+- [ ] 다중비교 보정 정책 명시
+- [ ] (선택) Pre-registration 등록 (ClinicalTrials.gov / OSF)
+
+## 봉인 후 행동 변화
+
+이 파일이 `LOCKED.md`로 존재하면 에이전트는:
+
+1. `docs/analysis-plan/` 내 문서 변경 요청을 받으면 작업 중지 후 사용자에게 확인
+2. SAP에 없는 분석을 `docs/analyses/planned/`에 추가하려는 시도를 차단
+3. 사용자가 "그래도 진행"을 승인하면 자동으로 `docs/analyses/deviations.md`에 기록
+
+## Pre-registration
+
+- ClinicalTrials.gov ID:
+- OSF DOI:
+- 기관 자체 등록 번호:
